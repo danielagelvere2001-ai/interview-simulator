@@ -1,0 +1,4 @@
+# Full video transcripts belong to their creators: keep them on this device, out of the public repository
+knowledge/transcripts/
+# Finished interviews are personal and handed in separately
+/transcripts/
